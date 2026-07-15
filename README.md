@@ -12,7 +12,7 @@
   Minha jornada é marcada pela construção de soluções robustas, APIs escaláveis e uma paixão por arquitetura de software e bancos de dados relacionais.
 </div>
 
-### Experiência Atual
+### Experiência
  Cargo: Desenvolvedor Fullstack
  Stack Principal: .NET, C#, React, Typescript, JQuery PostgreSQL e SQL Server.
 
