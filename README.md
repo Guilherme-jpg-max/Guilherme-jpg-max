@@ -2,7 +2,6 @@
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+J%C3%BAnior;C%23+%7C+.NET+%7C+React+%7C+TypeScript;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+(IFCE)" alt="Desenvolvedor Full Stack Júnior" />
-  <p>Crato, Ceará, Brasil</p>
 </div>
 
 ---
